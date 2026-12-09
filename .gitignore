@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# build cache
+*.tsbuildinfo
+
+# android build output
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+
+# os junk
+.DS_Store
+Thumbs.db

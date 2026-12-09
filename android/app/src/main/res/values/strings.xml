@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sirkula</string>
+    <string name="splash_tagline">Barang baik, babak baru.</string>
+    <string name="offline_kicker">Koneksi terputus</string>
+    <string name="offline_title">Server belum tersambung.</string>
+    <string name="offline_body">Aplikasi ini memuat Sirkula dari dev server web. Pastikan server berjalan, lalu muat ulang alamatnya.</string>
+    <string name="server_label">Alamat server</string>
+    <string name="server_hint">http://127.0.0.1:3000</string>
+    <string name="retry">Coba lagi</string>
+    <string name="offline_help">Gradle otomatis menjalankan adb reverse saat Run. Untuk HP via Wi-Fi, pakai IP LAN komputer, misalnya 192.168.1.24:3000, dan pastikan HP dan komputer di jaringan yang sama.</string>
+    <string name="no_app_for_link">Tidak ada aplikasi untuk membuka tautan ini.</string>
+</resources>

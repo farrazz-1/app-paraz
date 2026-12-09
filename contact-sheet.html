@@ -1,0 +1,13 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+body{font-family:Arial;background:#222;color:#fff;margin:16px}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+figure{margin:0;background:#111;border-radius:8px;overflow:hidden}
+img{width:100%;height:170px;object-fit:cover;display:block}
+figcaption{padding:6px 8px;font-size:12px;font-weight:bold}
+</style></head><body><h2>Image contact sheet</h2><div class="grid">
+<script>
+const names = ["bag","bag2","bike","books","books2","camera1","camera2","camera3","ceramics","chair1","chair2","coffee","denim","desk","dress","editorial1","editorial2","fashion1","guitar","headphones","headphones2","interior1","interior2","jacket","keyboard","keyboard2","lamp","laptop","library","phone","portrait1","portrait2","sneakers","sneakers2","sofa","typewriter","vase","vinyl","watch"];
+document.write(names.map(n=>`<figure><img src="public/images/raw/${n}.jpg"><figcaption>${n}</figcaption></figure>`).join(""));
+</script>
+</div></body></html>

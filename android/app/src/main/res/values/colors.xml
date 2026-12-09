@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bone">#EAE4D8</color>
+    <color name="cream">#F4F0E7</color>
+    <color name="paper">#FBF9F3</color>
+    <color name="ink">#17150F</color>
+    <color name="muted">#6C6659</color>
+    <color name="line">#D7CFC0</color>
+    <color name="clay">#B4512F</color>
+    <color name="honey">#ECC76B</color>
+</resources>
