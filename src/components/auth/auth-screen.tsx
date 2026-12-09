@@ -1,7 +1,6 @@
 "use client";
 
 import { type FormEvent, useEffect, useState } from "react";
-import Image from "next/image";
 import { useRouter } from "next/navigation";
 import {
   ArrowRight,
@@ -13,7 +12,6 @@ import {
   UserRound,
 } from "lucide-react";
 import { LogoMark } from "@/components/logo";
-import { categories } from "@/lib/data";
 import { cn } from "@/lib/format";
 import { useAppStore } from "@/lib/store";
 import {
@@ -84,33 +82,7 @@ export function AuthScreen() {
       </header>
 
       <main className="container-x pb-12 pt-6 sm:pt-10">
-        <div className="grid gap-10 lg:grid-cols-[1.02fr_0.98fr] lg:items-center lg:gap-16">
-          {/* Hero editorial, mengikuti beranda */}
-          <section>
-            <div className="no-scrollbar hidden gap-3 overflow-x-auto pb-1 sm:flex">
-              {categories.slice(0, 4).map((category) => (
-                <div key={category.id} className="w-[104px] shrink-0">
-                  <div className="arch-sm relative aspect-[3/4] overflow-hidden bg-sand">
-                    <Image
-                      src={category.image}
-                      alt={category.name}
-                      fill
-                      sizes="104px"
-                      className="object-cover"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-ink/55 via-transparent to-transparent" />
-                    <span className="absolute inset-x-2 bottom-2 rounded-full bg-paper/90 px-2 py-1 text-center text-[8.5px] font-semibold text-ink backdrop-blur-md">
-                      {category.name}
-                    </span>
-                  </div>
-                </div>
-              ))}
-              <div className="flex w-[132px] shrink-0 flex-col justify-end rounded-[24px] border border-dashed border-line/80 p-3 text-[8.5px] leading-relaxed text-muted">
-                Semua barang diperiksa, semua minus ditulis jujur.
-              </div>
-            </div>
-          </section>
-
+        <div className="mx-auto max-w-[560px]">
           {/* Kartu masuk / daftar */}
           <section className="mx-auto w-full max-w-[440px]">
             <div className="rounded-[30px] border border-line/70 bg-paper p-5 shadow-soft sm:p-7">
